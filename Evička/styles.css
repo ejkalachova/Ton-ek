@@ -1,0 +1,48 @@
+body{
+  margin:0;
+  padding:20px;
+  font-family:Arial, sans-serif;
+  text-align:center;
+  background:#ffe0f0;
+}
+
+/* Nadpis */
+h1{
+  color:#d60073;
+  margin-bottom:30px;
+}
+
+/* Velký prostor pro obrázek */
+.obrazek{
+  width:90%;
+  max-width:800px;
+  height:300px;
+  margin:0 auto 40px auto;
+  background:#ffb3d9;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.15);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#d60073;
+  font-size:20px;
+}
+
+/* Odkazy */
+nav a{
+  display:inline-block;
+  margin:10px;
+  padding:10px 20px;
+  background:#ff4da6;
+  color:white;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:bold;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+  transition:0.2s;
+}
+
+nav a:hover{
+  background:#ff1a8c;
+  transform:translateY(-3px);
+}
